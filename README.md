@@ -9,7 +9,6 @@ I'm a full-stack software engineer in Lisbon with about 18 months of professiona
 
 - **Most recently:** built a retrieval-augmented (RAG) assistant that helps new hires learn about company projects. It runs in production on AWS.
 - **Now:** studying for an MSc in Information Management Systems at NOVA IMS, with classes after working hours.
-- **How I work:** I use AI coding tools, mainly Claude Code.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-dark.svg">
