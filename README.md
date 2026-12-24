@@ -33,7 +33,7 @@ Answers questions about a company's projects and compares them, so new hires get
 
 ### Employee Attendance System
 
-Tracks attendance and gives administrators records and reports. Built with Clean Architecture.
+Tracks attendance and gives administrators records and reports. Professional work, so the code is private.
 
 `Angular 18` `ASP.NET Core` `Entity Framework` `Tailwind CSS`
 
