@@ -117,6 +117,8 @@ Turns recordings into text with timestamps, from the command line or over HTTP.
 <p>
 <img src="./assets/badges/claude.svg" height="30" alt="Claude">
 <img src="./assets/badges/openai.svg" height="30" alt="OpenAI">
+<img src="./assets/badges/cursor.svg" height="30" alt="Cursor">
+<img src="./assets/badges/antigravity.svg" height="30" alt="Antigravity">
 </p>
 
 ## Experience
