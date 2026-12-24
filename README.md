@@ -19,6 +19,17 @@ I'm a full-stack software engineer in Lisbon with about 18 months of professiona
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### [Invoice Tracker](https://github.com/AhmedEjaz/invoice-tracker)
+
+A web app for freelancers to create invoices and follow each one from draft to paid. A personal project with sample data.
+
+`Angular` `ASP.NET Core` `Entity Framework Core` `Tailwind CSS` `SQLite`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### Internal project assistant
