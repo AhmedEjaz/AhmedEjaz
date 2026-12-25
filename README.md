@@ -23,7 +23,7 @@ I'm a full-stack software engineer in Lisbon with about 18 months of professiona
 
 ### [Invoice Tracker](https://github.com/AhmedEjaz/invoice-tracker)
 
-A web app for freelancers to create invoices and follow each one from draft to paid. A personal project with sample data.
+A web app for freelancers to create invoices and follow each one from draft to paid. A personal project with sample data. [Try the live demo](https://invoice-tracker-lk0c.onrender.com) (the first load can take a minute).
 
 `Angular` `ASP.NET Core` `Entity Framework Core` `Tailwind CSS` `SQLite`
 
