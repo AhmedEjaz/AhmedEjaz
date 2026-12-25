@@ -5,7 +5,7 @@
 
 I'm a full-stack software engineer in Lisbon with about 18 months of professional experience. I work across front ends, APIs, databases and cloud, and I build LLM features on top of them.
 
-**Hiring for a role, or need something built?** Email me at [ahmed.ejaz.pr@gmail.com](mailto:ahmed.ejaz.pr@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/ahmed-ejaz-a613a1279).
+**Hiring for a role, or need something built?** See my work at [ahmedejaz.netlify.app](https://ahmedejaz.netlify.app), then email me at [ahmed.ejaz.pr@gmail.com](mailto:ahmed.ejaz.pr@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/ahmed-ejaz-a613a1279).
 
 - **Most recently:** built a retrieval-augmented (RAG) assistant that helps new hires learn about company projects. It runs in production on AWS.
 - **Now:** studying for an MSc in Information Management Systems at NOVA IMS, with classes after working hours.
