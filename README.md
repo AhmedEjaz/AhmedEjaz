@@ -52,11 +52,11 @@ Tracks attendance and gives administrators records and reports. Professional wor
 <tr>
 <td width="50%" valign="top">
 
-### [DocGuardian](https://github.com/AhmedEjaz/DocumentVerificationSystem)
+### [DocGuardian](https://github.com/AhmedEjaz/DocGuardian)
 
-A team project that checks university degrees against records on a blockchain. I built the whole front end.
+Issues degrees with a signed QR code, so anyone can check that one is real. The original was a university project by a team of three, where I did the front end development and integration. This is a rebuild of it. [Try the live demo](https://docguardian.onrender.com) (the first load can take a minute).
 
-`React` `Bootstrap` `GSAP` `Axios`
+`React` `Node.js` `Express` `Solidity`
 
 </td>
 <td width="50%" valign="top">
